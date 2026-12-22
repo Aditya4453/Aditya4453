@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 122" width="500" height="122" role="img" aria-label="LinkedIn"><title>LinkedIn</title><style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:'Courier New',monospace;font-weight:700}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path fill="#154d56" d="M9 5H491V46a15 15 0 0 0 0 30V117H9V76a15 15 0 0 0 0-30Z"/>
+<g stroke="#ffedc8" fill="none" color="#ffedc8" stroke-width="5"><g transform="translate(73 61) scale(.91)"><rect x="-33" y="-33" width="66" height="66" rx="9"/><circle cx="-16" cy="-17" r="3" fill="currentColor"/><path stroke-width="8" d="M-16-6V20M0-6V20M0 6C0-11 20-11 20 5V20"/></g>
+<path d="M383 5V117" opacity=".7" stroke-width="3" stroke-dasharray="8 6"/>
+<path d="M414 80l39-39m-38 0h38v38" stroke-width="7"/></g>
+<text x="242" y="80" font-size="55" font-weight="bold" fill="#ffedc8" letter-spacing="-1.4" text-anchor="middle">LinkedIn</text></svg>
